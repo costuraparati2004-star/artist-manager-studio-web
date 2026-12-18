@@ -1,0 +1,7 @@
+{
+  "name": "artist-manager-studio-web",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Artist Manager Studio — versión web con base de datos en Netlify",
+  "dependencies": { "@netlify/blobs": ">=8.0.0" }
+}

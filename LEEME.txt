@@ -1,0 +1,21 @@
+ARTIST MANAGER STUDIO — VERSIÓN WEB CON BASE DE DATOS (NETLIFY)
+
+PUBLICAR (la forma más segura es con GitHub)
+1. Crea un repositorio nuevo en GitHub y sube TODO el contenido de esta carpeta
+   (public/, netlify/, netlify.toml, package.json, .gitignore).
+2. En Netlify: Add new project > Import from Git > elige ese repositorio.
+   Netlify lee netlify.toml solo; no cambies nada y pulsa Deploy.
+3. En Netlify: Site configuration > Environment variables > Add variable:
+      Nombre:  AMS_PASSWORD
+      Valor:   una contraseña larga que solo tú sepas
+   Luego Deploys > Trigger deploy > Deploy site (para que la tome).
+4. Abre tu sitio, escribe esa contraseña y listo: tus datos quedan en la base de datos de Netlify.
+
+PASAR TUS DATOS ACTUALES
+- En la app de Windows: Configuración > "Exportar respaldo completo".
+- En la web: Configuración > "Importar respaldo". Se subirán solos a la nube.
+
+NOTAS
+- Sin AMS_PASSWORD el servidor rechaza todo (nadie puede leer tus datos).
+- La app guarda primero en el dispositivo y luego sube a la nube; funciona sin internet y se pone al día al volver.
+- La carpeta ya no incluye Discord ni Pinterest.
